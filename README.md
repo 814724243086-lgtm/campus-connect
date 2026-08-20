@@ -10,7 +10,7 @@ The main aim of this project is to create a **simple, attractive, and user-frien
 
 View the complete **Campus Connect UI/UX Design** here:
 
-🔗 **[View Campus Connect Design on Figma](https://www.figma.com/design/Lp8KjbirsohaGvWWaLh7mo/campus-connect?t=fJLhGCACVNJwgCIE-1)**
+🔗 **[View Campus Connect Design on Figma](https://www.figma.com/design/Lp8KjbirsohaGvWWaLh7mo/campus-connect?node-id=0-1&t=BCNUWQSHhr6zTSRr-1)**
 
 ---
 
